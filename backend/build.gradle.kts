@@ -51,8 +51,6 @@ dependencies {
     implementation("me.paulschwarz:springboot3-dotenv:5.1.0")
     // twitter
     implementation("org.twitter4j:twitter4j-core:4.0.7")
-    // slack
-    implementation("com.slack.api:slack-api-client:1.45.3")
     // swagger
     implementation("org.springdoc:springdoc-openapi-starter-webmvc-ui:2.8.5")
 
